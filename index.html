@@ -63,7 +63,7 @@ button{font-weight:800;cursor:pointer}button:hover{border-color:var(--bl)}:focus
 </header>
 <style>
 .wrap{max-width:1200px;margin:auto;padding-inline:20px}
-.plan{--mut:#5a6880;position:relative;margin-top:clamp(-84px,-7vw,-52px);background:#fff;border-radius:32px;padding:clamp(18px,2.4vw,28px);box-shadow:0 24px 60px -18px #0c2a5b40;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,3.6vw,48px);align-items:center}
+.plan{--mut:#5a6880;position:relative;margin-top:16px;background:#fff;border-radius:32px;padding:clamp(18px,2.4vw,28px);box-shadow:0 24px 60px -18px #0c2a5b40;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,3.6vw,48px);align-items:center}
 /* 한 장씩 뜯는 달력 */
 #dtitle{position:relative;width:196px;border-radius:24px;background:#fff4e6;text-align:center;overflow:hidden;line-height:1;letter-spacing:-.02em;font-weight:800;padding-bottom:20px}
 #dtitle small{display:block;background:var(--or);color:#fff;font-size:16px;padding:22px 0 12px}
@@ -71,7 +71,7 @@ button{font-weight:800;cursor:pointer}button:hover{border-color:var(--bl)}:focus
 #dtitle b{display:block;font:700 92px/1 'SB Aggro','Pretendard Variable',sans-serif;letter-spacing:0;padding-top:22px}
 #dtitle span{font-size:18px;color:var(--or)}
 .pick{display:grid;gap:18px}
-.safe{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:36px;font-weight:600}.safe svg{flex:none}
+.safe{display:flex;gap:10px;align-items:center;justify-content:center;position:relative;margin-top:clamp(-88px,calc(-1.5vw - 68px),-70px);font-weight:600}.safe svg{flex:none}
 .top{display:flex;align-items:center;gap:14px}
 #week{flex:1;display:grid;grid-template-columns:34px repeat(7,minmax(0,1fr)) 34px;align-items:center}
 #week button{min-height:0;padding:0;border:0;background:none;border-radius:16px;font-size:13px;font-weight:600;color:var(--mut)}
@@ -93,16 +93,16 @@ button{font-weight:800;cursor:pointer}button:hover{border-color:var(--bl)}:focus
 #dtitle{width:100%;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:14px;padding:0 18px 0 0;text-align:left}#dtitle small{padding:22px 16px;font-size:15px}#dtitle b{font-size:52px;padding:6px 0 0}#dtitle::before,#dtitle::after{display:none}
 #week{grid-template-columns:28px repeat(7,minmax(0,1fr)) 28px}#week .ar{height:28px}#week button b{width:34px;height:34px;font-size:17px}.jump input{flex:1}.jump{width:100%}.opts .lb{width:100%}.chips button{min-width:48px;padding:0 11px}}
 </style>
-<div class="wrap"><section class="plan" aria-label="날짜와 문제지 고르기">
+<div class="wrap"><p class="safe"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5.2-3.4 9.3-8 11-4.6-1.7-8-5.800-8-11V5z" fill="#0878c9"/><path d="M8 12l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>이 사이트는 이름이나 점수 같은 <u>개인정보를 수집하지 않아요.</u> 푼 기록은 이 기기에만 남아요.</span></p>
+<section class="plan" aria-label="날짜와 문제지 고르기">
   <h2 id="dtitle"></h2>
   <div class="pick">
     <div class="top"><div id="week"></div><div class="jump"><input type="date" id="date" aria-label="날짜 고르기"><button id="today">오늘로</button></div></div>
     <div class="opts"><div><p class="lb">인쇄할 양</p><div class="chips" id="days"></div><p id="dnote" role="status"></p></div></div>
   </div>
-</section>
-<p class="safe"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5.2-3.4 9.3-8 11-4.6-1.7-8-5.800-8-11V5z" fill="#0878c9"/><path d="M8 12l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>이 사이트는 이름이나 점수 같은 <u>개인정보를 수집하지 않아요.</u> 푼 기록은 이 기기에만 남아요.</span></p></div>
+</section></div>
 <style>
-.view{margin-top:clamp(22px,2.6vw,30px);background:var(--navy);color:#fff}.view>div{padding-block:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:start}
+.view{margin-top:18px;background:var(--navy);color:#fff}.view>div{padding-block:clamp(22px,2.8vw,34px) clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:start}
 .do{position:sticky;top:28px}.view h2{font-size:clamp(28px,3.4vw,40px)}#vdate{margin:8px 0 18px;font-size:17px;font-weight:600;color:#cfe0f5}
 .vset{margin-bottom:16px}.vset #lnote{margin:8px 0 0;font-weight:500}.vset p{font-size:15px;font-weight:700;color:#cfe0f5;margin-bottom:8px}.vset .chips{background:#1c3d72;border-radius:14px}.vset .chips button{flex:1;min-width:0;padding:0;min-height:36px;border-radius:11px;color:#cfe0f5;font-size:16px}.vset .chips button:hover{color:#fff}.vset .chips [aria-pressed=true],.vset .chips [aria-pressed=true]:hover{background:#fff;color:var(--ink)}
 .acts{display:grid;gap:10px}.acts button{display:flex;align-items:center;gap:12px;min-height:50px;border-radius:16px;font-size:17px;padding:0 18px;text-align:left}.acts svg{flex:none}
